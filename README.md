@@ -1,1 +1,0 @@
-# interpretacion_R
